@@ -2,6 +2,6 @@ User-agent: *
 Allow: /
 
 # Plain-language site summary for AI / LLM tools (optional convention)
-# https://top10masjidsoftware.netlify.app/llms.txt
+# https://top10masjidmanagementsoftware.netlify.app/llms.txt
 
-Sitemap: https://top10masjidsoftware.netlify.app/sitemap.xml
+Sitemap: https://top10masjidmanagementsoftware.netlify.app/sitemap.xml

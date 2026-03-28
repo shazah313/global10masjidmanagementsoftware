@@ -2,7 +2,7 @@
 
 Top 10 masjid / mosque management software — static comparison site (Netlify).
 
-**Live (after deploy):** set your Netlify URL in site settings.
+**Live:** [https://top10masjidmanagementsoftware.netlify.app/](https://top10masjidmanagementsoftware.netlify.app/) (after you set this site name in Netlify).
 
 **Stack:** HTML, CSS, Three.js (CDN). Publish root: repository root (see `netlify.toml`).
 
