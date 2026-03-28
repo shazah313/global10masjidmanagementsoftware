@@ -1,0 +1,22 @@
+# global10masjidmanagementsoftware
+
+Top 10 masjid / mosque management software — static comparison site (Netlify).
+
+**Live (after deploy):** set your Netlify URL in site settings.
+
+**Stack:** HTML, CSS, Three.js (CDN). Publish root: repository root (see `netlify.toml`).
+
+## Deploy on Netlify
+
+1. [Import from Git](https://app.netlify.com/) → connect this repo.
+2. Build command: *(leave empty)*
+3. Publish directory: **`.`** (root)
+
+Or use [Netlify Drop](https://app.netlify.com/drop) with this folder.
+
+## Files
+
+- `index.html` — main site  
+- `llms.txt` — plain summary for AI tools  
+- `robots.txt`, `sitemap.xml` — SEO  
+- `netlify.toml` — headers & publish path  
